@@ -4,7 +4,7 @@ A soft pneumatic pipe-crawling robot built for the Robosoft In-Pipe Locomotion c
 
 **Team:** William Hasey, Sara Lopez, Adrian Helmerci
 
-WormBot moves through pipes with three individually controlled Kresling origami actuators and flexible 3D-printed feet, using friction-based, inchworm-style gaits. It placed in the top three at the competition, clearing straight sections, turns, and a flexible tube obstacle despite an actuator leak mid-run. The full design and results are in [`paper/WormBot_Final_Report.pdf`](paper/WormBot_Final_Report.pdf).
+WormBot moves through pipes with three individually controlled Kresling origami actuators and flexible 3D-printed feet, using friction-based locomotion. It placed in the top three at the competition, clearing straight sections, turns, and a flexible tube obstacle despite an actuator leak mid-run. The full design and results are in [`paper/WormBot_Final_Report.pdf`](paper/WormBot_Final_Report.pdf).
 
 ## Valve control
 
