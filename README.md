@@ -8,7 +8,7 @@ WormBot moves through pipes with three individually controlled Kresling origami 
 
 ## Valve control
 
-William Hasey wrote the valve control code. `firmware/Pneumatics/Pneumatics.ino` drives the solenoid valves that connect each actuator to vacuum. Single-key serial commands sequence the gait:
+`firmware/Pneumatics/Pneumatics.ino` drives the solenoid valves that connect each actuator to vacuum. Single-key serial commands sequence the gait:
 
 | Key | Action |
 |---|---|
